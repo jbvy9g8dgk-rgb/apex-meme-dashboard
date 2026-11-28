@@ -1,7 +1,7 @@
 {
   "version": "V4",
   "mode": "PAPER",
-  "updated_at": "2026-11-28T14:01:09.908001+00:00",
+  "updated_at": "2026-11-28T21:46:05.797669+00:00",
   "equity": 5.292985430362091e+26,
   "cash": 5.292985430362091e+26,
   "positions": [],
@@ -4187,6 +4187,10 @@
     {
       "time": "2026-11-28T14:01:09.949319+00:00",
       "equity": 5.292985430362091e+26
+    },
+    {
+      "time": "2026-11-28T21:46:05.833159+00:00",
+      "equity": 5.292985430362091e+26
     }
   ],
   "workers": {
@@ -4196,7 +4200,7 @@
     "supervisor": "ACTIVE"
   },
   "statistics": {
-    "candidates": 46,
+    "candidates": 44,
     "total_trades": 80,
     "open_positions": 0,
     "errors": 0
