@@ -1,16 +1,10 @@
 {
   "version": "V4",
   "mode": "PAPER",
-  "updated_at": "2026-12-04T18:03:26.171606+00:00",
-  "equity": 5.285928878834515e+26,
-  "cash": 4.9755224386232805e+26,
+  "updated_at": "2026-12-05T01:01:13.580586+00:00",
+  "equity": 5.2606332540893336e+26,
+  "cash": 5.104161489906976e+26,
   "positions": [
-    {
-      "symbol": "PUMP",
-      "entry_price": 0.00261085,
-      "quantity": 6.05150104741017e+27,
-      "cost": 1.5878956291086274e+25
-    },
     {
       "symbol": "ACR",
       "entry_price": 3.05828,
@@ -674,6 +668,14 @@
       "price": 3.05828,
       "total": 1.5867342882794785e+25,
       "profit": null
+    },
+    {
+      "time": "2026-12-05T01:01:13.579079+00:00",
+      "side": "SELL",
+      "symbol": "PUMP",
+      "price": 0.00213642,
+      "total": 1.2863905128369495e+25,
+      "profit": -3.0150511627167783e+24
     }
   ],
   "portfolio_history": [
@@ -4264,6 +4266,10 @@
     {
       "time": "2026-12-04T18:03:26.222591+00:00",
       "equity": 5.285928878834515e+26
+    },
+    {
+      "time": "2026-12-05T01:01:13.631917+00:00",
+      "equity": 5.2606332540893336e+26
     }
   ],
   "workers": {
@@ -4273,9 +4279,9 @@
     "supervisor": "ACTIVE"
   },
   "statistics": {
-    "candidates": 52,
-    "total_trades": 82,
-    "open_positions": 2,
+    "candidates": 49,
+    "total_trades": 83,
+    "open_positions": 1,
     "errors": 0
   },
   "real_money_enabled": false,
