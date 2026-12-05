@@ -1,17 +1,10 @@
 {
   "version": "V4",
   "mode": "PAPER",
-  "updated_at": "2026-12-05T01:01:13.580586+00:00",
-  "equity": 5.2606332540893336e+26,
-  "cash": 5.104161489906976e+26,
-  "positions": [
-    {
-      "symbol": "ACR",
-      "entry_price": 3.05828,
-      "quantity": 5.162380870417623e+24,
-      "cost": 1.5867342882794785e+25
-    }
-  ],
+  "updated_at": "2026-12-05T09:09:05.185221+00:00",
+  "equity": 5.1073087222147426e+26,
+  "cash": 5.1073087222147426e+26,
+  "positions": [],
   "history": [
     {
       "time": "2026-10-11T22:17:28.748000+00:00",
@@ -676,6 +669,14 @@
       "price": 0.00213642,
       "total": 1.2863905128369495e+25,
       "profit": -3.0150511627167783e+24
+    },
+    {
+      "time": "2026-12-05T09:09:05.184089+00:00",
+      "side": "SELL",
+      "symbol": "ACR",
+      "price": 0.0612711,
+      "total": 3.14723230776698e+23,
+      "profit": -1.5552619652018087e+25
     }
   ],
   "portfolio_history": [
@@ -4270,6 +4271,10 @@
     {
       "time": "2026-12-05T01:01:13.631917+00:00",
       "equity": 5.2606332540893336e+26
+    },
+    {
+      "time": "2026-12-05T09:09:05.230645+00:00",
+      "equity": 5.1073087222147426e+26
     }
   ],
   "workers": {
@@ -4279,9 +4284,9 @@
     "supervisor": "ACTIVE"
   },
   "statistics": {
-    "candidates": 49,
-    "total_trades": 83,
-    "open_positions": 1,
+    "candidates": 54,
+    "total_trades": 84,
+    "open_positions": 0,
     "errors": 0
   },
   "real_money_enabled": false,
