@@ -1,17 +1,10 @@
 {
   "version": "V4",
   "mode": "PAPER",
-  "updated_at": "2026-12-20T01:57:52.527859+00:00",
-  "equity": 5.136250194523626e+26,
-  "cash": 4.9843834535929836e+26,
-  "positions": [
-    {
-      "symbol": "WAVE",
-      "entry_price": 0.00129381,
-      "quantity": 1.185532716086203e+28,
-      "cost": 1.5415618928638094e+25
-    }
-  ],
+  "updated_at": "2026-12-20T07:55:21.730894+00:00",
+  "equity": 5.169831523107521e+26,
+  "cash": 5.169831523107521e+26,
+  "positions": [],
   "history": [
     {
       "time": "2026-10-11T22:17:28.748000+00:00",
@@ -724,6 +717,14 @@
       "price": 0.00129381,
       "total": 1.5415618928638094e+25,
       "profit": null
+    },
+    {
+      "time": "2026-12-20T07:55:21.597628+00:00",
+      "side": "SELL",
+      "symbol": "WAVE",
+      "price": 0.00157212,
+      "total": 1.8544806951453744e+25,
+      "profit": 3.12918802281565e+24
     }
   ],
   "portfolio_history": [
@@ -4478,6 +4479,10 @@
     {
       "time": "2026-12-20T01:57:52.581908+00:00",
       "equity": 5.136250194523626e+26
+    },
+    {
+      "time": "2026-12-20T07:55:22.181534+00:00",
+      "equity": 5.169831523107521e+26
     }
   ],
   "workers": {
@@ -4487,9 +4492,9 @@
     "supervisor": "ACTIVE"
   },
   "statistics": {
-    "candidates": 50,
-    "total_trades": 89,
-    "open_positions": 1,
+    "candidates": 51,
+    "total_trades": 90,
+    "open_positions": 0,
     "errors": 0
   },
   "real_money_enabled": false,
