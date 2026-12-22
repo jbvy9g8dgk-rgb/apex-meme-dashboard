@@ -1,10 +1,17 @@
 {
   "version": "V4",
   "mode": "PAPER",
-  "updated_at": "2026-12-22T11:59:16.231768+00:00",
-  "equity": 6.745200710444323e+28,
-  "cash": 6.745200710444323e+28,
-  "positions": [],
+  "updated_at": "2026-12-22T19:11:20.058968+00:00",
+  "equity": 6.742195422999075e+28,
+  "cash": 6.542844689130993e+28,
+  "positions": [
+    {
+      "symbol": "PUMP",
+      "entry_price": 0.00251995,
+      "quantity": 7.99000937347023e+29,
+      "cost": 2.023560213133297e+27
+    }
+  ],
   "history": [
     {
       "time": "2026-10-11T22:17:28.748000+00:00",
@@ -741,6 +748,14 @@
       "price": 12.6126,
       "total": 6.69505334467018e+28,
       "profit": 6.693502395213248e+28
+    },
+    {
+      "time": "2026-12-22T19:11:20.056071+00:00",
+      "side": "BUY",
+      "symbol": "PUMP",
+      "price": 0.00251995,
+      "total": 2.023560213133297e+27,
+      "profit": null
     }
   ],
   "portfolio_history": [
@@ -4535,6 +4550,10 @@
     {
       "time": "2026-12-22T11:59:16.275088+00:00",
       "equity": 6.745200710444323e+28
+    },
+    {
+      "time": "2026-12-22T19:11:20.119324+00:00",
+      "equity": 6.742195422999075e+28
     }
   ],
   "workers": {
@@ -4545,8 +4564,8 @@
   },
   "statistics": {
     "candidates": 47,
-    "total_trades": 92,
-    "open_positions": 0,
+    "total_trades": 93,
+    "open_positions": 1,
     "errors": 0
   },
   "real_money_enabled": false,
